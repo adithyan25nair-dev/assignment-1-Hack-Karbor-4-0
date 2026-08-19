@@ -1,0 +1,144 @@
+/* 1. Global Reset & Page Alignment */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color:#d4f212;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 2. Box Model & Card Container */
+.profile-card {
+  background: linear-gradient(180deg, #ed3b05 0%, #ebebe6 35%, #f2f2e4 70%);
+  width: 320px;
+  padding: 32px 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(223, 50, 15, 0.74);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(201, 38, 9, 0.689);
+}
+/* 3. Image Styling */
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #e0e7ff;
+  margin-bottom: 16px;
+}
+.avatar-wrapper {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.avatar-wrapper .avatar {
+  margin-bottom: 0;
+}
+
+.status-dot {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  width: 16px;
+  height: 16px;
+  background-color: #22c55e;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+}
+
+/* 4. Typography & Spacing */
+.name {
+  font-size: 1.25rem;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.title {
+  font-size: 0.875rem;
+  color: #4f46e5;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.bio {
+  font-size: 0.875rem;
+  color: #6b7280;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* 5. Flexbox: Skill Badges */
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.badge {
+  background-color: #f3f4f6;
+  color: #374151;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+  transition:all 0.2s ease-in-out;
+}
+.badge:hover {
+  background-color: #4f46e5;
+  color: #ffffff;
+  transform: translateY(-3px);
+
+}
+
+/* 6. Flexbox & Interactivity: Buttons */
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  flex: 1;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary {
+  background-color: #ce2b0e;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #ce2b0e;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.btn-secondary:hover {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+  transform: translateY(-2px);
+}
